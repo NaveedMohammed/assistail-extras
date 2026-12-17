@@ -6,7 +6,7 @@
   "author": "Assistail",
   "description": "A food bowl beside your buddy that empties as you use your Claude Code limit. Hover it for the numbers; click it for your sessions, 30 days of use, suggestions and tips. Your buddy speaks up only near the limit. Everything stays on this PC.",
   "minApp": "2.6.0",
-  "icon": "ðŸ¥£",
+  "icon": "🥣",
   "feature": "usage",
   "settings": {
     "alerts": { "type": "bool", "label": "Tell me near the limit", "default": true },

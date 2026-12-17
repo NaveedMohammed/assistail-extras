@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-24T02:43:15Z",
+  "generated": "2026-12-17T01:24:06Z",
   "packs": [
     {
       "id": "end-of-day",
@@ -57,6 +57,20 @@
       "size": 594,
       "sha256": "5155973f4f1a18ac6df1b1a02b884233c4059c40623fccee27d6fa15f1f8eae3",
       "json_sha256": "f434b42bb40aba712c58e203c706a231a21d2bf47e21946937b5f10f6035c656"
+    },
+    {
+      "id": "usage",
+      "name": "Claude Code usage",
+      "version": "1.0.0",
+      "author": "Assistail",
+      "description": "A food bowl beside your buddy that empties as you use your Claude Code limit. Hover it for the numbers; click it for your sessions, 30 days of use, suggestions and tips. Your buddy speaks up only near the limit. Everything stays on this PC.",
+      "icon": "🥣",
+      "minApp": "2.6.0",
+      "kind": "feature",
+      "file": "dist/usage-1.0.0.zip",
+      "size": 465,
+      "sha256": "638cc0affa4beccd1df0f964037c9b8295cd5b166d51fd5d569c8c3d9ea561ea",
+      "json_sha256": "fb697ceaa3ad9b89edaadaca6fba02a55bafbf5459c956f6bbe275e53e5ae6cd"
     },
     {
       "id": "water",
