@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-17T01:24:06Z",
+  "generated": "2026-12-19T06:45:46Z",
   "packs": [
     {
       "id": "end-of-day",
@@ -85,6 +85,20 @@
       "size": 574,
       "sha256": "aa62e7312a0308064593861225ec8b580573f3bef7beeb26faac0d290b8a29e4",
       "json_sha256": "78abdd7f7556d06fcc5fe6f9454e7dc5f3d760b1475c875db6cf1352cf4386e7"
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "version": "1.0.0",
+      "author": "Assistail",
+      "description": "He basks in the sun, wraps up in a blanket when it's cold and pops an umbrella in the rain. Hover the little weather icon beside him for the next hours; now and then a tip. You pick your town once: only its rounded position goes to Open-Meteo.com, every 30 minutes. Weather data by Open-Meteo.com.",
+      "icon": "🌦",
+      "minApp": "2.7.0",
+      "kind": "feature",
+      "file": "dist/weather-1.0.0.zip",
+      "size": 675,
+      "sha256": "8f65747726b5a917db511d6dde92410c650d08df74dc3329b6565e66671fc118",
+      "json_sha256": "dbf49e78cb9370bfc2a653f824795ceadaad82387398c489ef5609c5681597e4"
     }
   ],
   "buddies": [

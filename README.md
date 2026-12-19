@@ -21,6 +21,7 @@ pack can't run programs or reach the internet.
 | 💧 [Water reminder](packs/water/extra.json) | Reminds you to drink some water and counts your glasses for the day. |
 | 👀 [Eye break (20-20-20)](packs/eye-break/extra.json) | Every 20 minutes, look at something about 6 m away for 20 seconds. |
 | 🌆 [End-of-day nudge](packs/end-of-day/extra.json) | At the end of your day he suggests wrapping up, with what you got done. |
+| 🌦 [Weather](packs/weather/extra.json) | He feels the local weather: basks in the sun, wraps up in a blanket when it's cold, pops an umbrella in the rain. Needs Assistail 2.7.0. |
 
 ## Buddies
 
@@ -50,5 +51,8 @@ The app installs buddies only from this signed catalog, and checks every file in
 
 The app downloads `index.json` when you open the Extras window (and once a day to look for pack updates, which you can
 turn off). Nothing about you or your PC is sent. There are no accounts or download counts.
+
+The weather pack is the one exception, and only after you agree: it sends the rounded position of the town you pick to
+[Open-Meteo.com](https://open-meteo.com/) every 30 minutes. Weather data by Open-Meteo.com (CC BY 4.0).
 
 Unofficial community project, not affiliated with Anthropic.
