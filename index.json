@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-19T06:45:46Z",
+  "generated": "2026-12-19T18:14:19Z",
   "packs": [
     {
       "id": "end-of-day",
@@ -105,14 +105,14 @@
     {
       "id": "cat",
       "name": "Calico cat",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Assistail",
       "description": "A calico kitten with a plaid cloth tied on his paw. He tries to pull it off, licks your pointer, and runs away when you try to put it back on.",
       "icon": "🐱",
       "minApp": "2.5.0",
-      "url": "https://github.com/NaveedMohammed/assistail-extras/releases/download/buddy-cat-1.0.0/cat-1.0.0.zip",
-      "size": 17981530,
-      "sha256": "95a0c9326cee30890efc50cd4d7db56383f5c4de3fe04a781202ab5163b78777"
+      "url": "https://github.com/NaveedMohammed/assistail-extras/releases/download/buddy-cat-1.1.0/cat-1.1.0.zip",
+      "size": 21920142,
+      "sha256": "d91a8a082fd52fc2977d5da07d053cb65f2d6c87405b67ce4cdbe3b5dbd52a42"
     }
   ]
 }

@@ -31,7 +31,7 @@ Other buddies to swap in for the lion (Assistail 2.5.0 or newer: *Buddy → Get 
 
 | Buddy | What he's like |
 |---|---|
-| 🐱 [Calico cat](buddies/cat.json) <br> [![Downloads](https://img.shields.io/github/downloads/NaveedMohammed/assistail-extras/buddy-cat-1.0.0/total?label=downloads&color=e8833a)](https://github.com/NaveedMohammed/assistail-extras/releases/tag/buddy-cat-1.0.0) | A calico kitten with a plaid cloth tied on his paw. He tries to pull it off, licks your pointer, and runs away when you try to put it back on. |
+| 🐱 [Calico cat](buddies/cat.json) <br> [![Downloads](https://img.shields.io/github/downloads/NaveedMohammed/assistail-extras/buddy-cat-1.1.0/total?label=downloads&color=e8833a)](https://github.com/NaveedMohammed/assistail-extras/releases/tag/buddy-cat-1.1.0) | A calico kitten with a plaid cloth tied on his paw. He tries to pull it off, licks your pointer, and runs away when you try to put it back on. |
 
 A buddy is a set of animation frames, so its zip is too big for the repo: it's a release asset
 (`releases/download/buddy-<id>-<version>/<id>-<version>.zip`), and `buddies/<id>.json` records its size and SHA-256.
